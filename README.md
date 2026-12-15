@@ -78,8 +78,8 @@ Sistema para pequeños comercios: caja, existencias y cuentas por cobrar, con hi
 ### guerrero · Librería de interfaz
 Componentes comunes para mis aplicaciones (CSS, React y Flutter), con pruebas de accesibilidad y un comprobador automático para que todas sigan la misma línea gráfica. *Código privado.*
 
-### [SIPAD](https://github.com/enmanuelgs/SIPADBackend) · Sistema Predictivo de Abandono Escolar (tesis)
-Analítica para predecir la deserción escolar a escala nacional en la República Dominicana, con datos del MINERD, la ONE, el CONANI y el MISPAS. Clean Architecture y Repository Pattern; C#, ASP.NET Core, PostgreSQL, Entity Framework Core y CsvHelper; 12 servicios ETL, un orquestador del proceso y 8 controladores REST.
+### SIPAD · Sistema Predictivo de Abandono Escolar (tesis)
+Analítica para predecir la deserción escolar a escala nacional en la República Dominicana, con datos del MINERD, la ONE, el CONANI y el MISPAS. Clean Architecture y Repository Pattern; C#, ASP.NET Core, PostgreSQL, Entity Framework Core y CsvHelper; 12 servicios ETL, un orquestador del proceso y 8 controladores REST. *Código privado.*
 
 ### SEGMUN · Gestión de Modelos de Naciones Unidas
 Administración y evaluación de Modelos de Naciones Unidas: delegados, comités, pases de lista y participaciones en tiempo real. .NET 9, Entity Framework Core, PostgreSQL y React. *Código privado.*
