@@ -1,99 +1,110 @@
 <div align="center">
 
 # Enmanuel Guerrero Santana
-### Desarrollador de Software · Full Stack · Student Leader
 
-[![ITLA](https://img.shields.io/badge/ITLA-Técnico%20Superior%20en%20Desarrollo%20de%20Software-0057A8?style=flat-square&logoColor=white)](https://www.itla.edu.do/)
-[![GPA](https://img.shields.io/badge/Índice%20Académico-3.8%20%2F%204.0-gold?style=flat-square)](https://www.itla.edu.do/)
-[![Dominican Republic](https://img.shields.io/badge/🇩🇴-Santo%20Domingo%2C%20RD-002D62?style=flat-square)](https://en.wikipedia.org/wiki/Dominican_Republic)
+### Desarrollador Full Stack · C#, .NET, Angular, React y SQL Server · Clean Architecture
 
-🌐 [egsportafolio.vercel.app](https://egsportafolio.vercel.app/) &nbsp;|&nbsp; 📧 enmanuelgs002@gmail.com &nbsp;|&nbsp; 📞 +1 809 706 1588
+[![ITLA](https://img.shields.io/badge/ITLA-Tecnólogo%20en%20Desarrollo%20de%20Software-002773?style=flat-square)](https://www.itla.edu.do/)
+[![Summa Cum Laude](https://img.shields.io/badge/Summa%20Cum%20Laude-357C95?style=flat-square)](https://www.itla.edu.do/)
+[![Santo Domingo](https://img.shields.io/badge/Santo%20Domingo-República%20Dominicana-002773?style=flat-square)](https://en.wikipedia.org/wiki/Santo_Domingo)
+
+[eguerrero.dev](https://eguerrero.dev) · [LinkedIn](https://www.linkedin.com/in/enmanuel-guerrero-698b80247/) · contacto@eguerrero.dev
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
-Desarrollador de Software en formación, estudiante de término en el **Instituto Tecnológico de las Américas (ITLA)**. Me especializo en construir soluciones completas — desde interfaces web hasta sistemas backend robustos — aplicando buenas prácticas de arquitectura de software y metodologías ágiles.
+Soy desarrollador full stack en Santo Domingo. En el ITLA desarrollo y mantengo sistemas institucionales con .NET, Angular y SQL Server, y lidero la migración de varios de ellos a Clean Architecture.
 
-He trabajado en proyectos reales tanto en el sector público como en instituciones educativas, y actualmente desarrollo **SIPAD**, un sistema predictivo de deserción escolar a escala nacional como proyecto de tesis. Creo en el software como herramienta de transformación social.
+Me interesa el software que otros puedan entender y mantener: código ordenado, accesos seguros y entregas automatizadas. Antes colaboré en proyectos del Ministerio de Educación con .NET 10, CQRS y React.
+
+Soy Tecnólogo en Desarrollo de Software, graduado Summa Cum Laude del ITLA. Fuera del código, soy voluntario en programas de liderazgo, debate y Modelos de Naciones Unidas, donde aprendí a escuchar, argumentar y trabajar en equipo.
 
 ---
 
-## 🔧 Stack Tecnológico
-
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+## Tecnologías
 
 **Backend**
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-**Bases de Datos**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+**Frontend**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Bases de datos**
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Herramientas**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 
 ---
 
-## 🌟 Proyectos Principales
+## Experiencia
 
-### 🎓 [SIPAD](https://github.com/enmanuelgs) — Sistema Predictivo de Abandono Escolar *(Tesis)*
-Sistema de analítica avanzada para predecir la deserción escolar a escala nacional en la República Dominicana. Integra datos de múltiples instituciones como **MINERD, ONE, CONANI y MISPAS**.
-- 🏗️ **Arquitectura**: Clean Architecture & Repository Pattern.
-- ⚙️ **Stack**: C# ASP.NET Core · PostgreSQL · Entity Framework Core 8.0 · CsvHelper.
-- 📦 **Detalles**: Implementación de 12 servicios ETL, orquestador de pipeline y 8 controladores REST.
+### Técnico de Programación · ITLA
+*Agosto 2026 – actualidad*
 
-### 🏛️ [SEGMUN](https://github.com/enmanuelgs/SEGMUN) — Sistema de Gestión para Modelos UN
-Solución tecnológica integral para la administración y evaluación de Modelos de Naciones Unidas. Automatiza la gestión de delegados, comités y garantiza precisión en las métricas de desempeño mediante una interfaz moderna.
-- ⚙️ **Stack**: .NET 9 · C# · Entity Framework Core · PostgreSQL · React.
-- 📋 **Impacto**: Optimización de la lógica de evaluación y seguimiento en tiempo real de pases de lista y participaciones.
+Desarrollo y mantengo APIs en .NET 10 con Clean Architecture, Entity Framework Core y SQL Server, con autenticación JWT e inicio de sesión único. Trabajo también en interfaces con Angular, TypeScript y actualizaciones en tiempo real con SignalR. Lidero la migración de sistemas institucionales a Clean Architecture, realizo revisiones de seguridad y configuro CI/CD en Azure DevOps.
 
----
+### Desarrollador de Software (pasantía) · Ministerio de Educación de la República Dominicana (MINERD)
+*Abril 2026 – julio 2026*
 
-## 🚀 Otros Proyectos
-
-- 📊 **[Opinions Analytics](https://github.com/enmanuelgs/OpinionsAnalytics)**: Proceso ETL para análisis de opiniones de clientes usando C# y SQL Server.
-- 📞 **[Agenda Multicapas React](https://github.com/enmanuelgs/agendaMulticapasReact)**: Gestión de contactos con arquitectura en capas consumiendo una API robusta.
-- 🎮 **[Mokepon](https://github.com/enmanuelgs/mokepon)**: Juego interactivo desarrollado con JavaScript y Node.js para fortalecer lógica de programación.
+Colaboré en el backend de proyectos institucionales con .NET 10, Clean Architecture, CQRS y MediatR, y en interfaces con React 19, TypeScript, SWR y MUI, con atención al rendimiento y la usabilidad.
 
 ---
 
-## 💼 Experiencia Laboral
+## Proyectos
 
-### 🏛️ Dirección Central de Inteligencia y Tecnología P.N. (DINTEL)
-**Pasante — Departamento de Tecnología** · *Sep 2022 – Jun 2023*
-- Desarrollo de sistema de escritorio para control de inventario usando **C# .NET** y **SQL Server**.
-- Soporte técnico de primer y segundo nivel e informes técnicos de infraestructura.
+### [Horavia](https://eguerrero.dev/horavia/) · Citas y reservas en línea
+Sistema de citas para negocios de servicios: los clientes reservan solos y el negocio organiza su agenda. .NET 10 y React. *Código privado.*
 
-### 🏫 Politécnico Belisario Peguero Guerrero
-**Desarrollador — Sistema de Registro** · *Ene 2022 – Ago 2022*
-- Optimización de procesos administrativos liderando equipo bajo metodología **SCRUM**.
-- Elaboración de documentación técnica completa (Diagramas UML, Flujos y Casos de Uso).
+### Coteja · Tareas, calendario y finanzas personales
+Aplicación web y Android con su propia API. .NET, React y Flutter. *Código privado.*
+
+### Cuadre · Ventas, inventario y fiados
+Sistema para pequeños comercios: caja, existencias y cuentas por cobrar, con historial de auditoría. .NET y React. *Código privado.*
+
+### guerrero · Librería de interfaz
+Componentes comunes para mis aplicaciones (CSS, React y Flutter), con pruebas de accesibilidad y un comprobador automático para que todas sigan la misma línea gráfica. *Código privado.*
+
+### [SIPAD](https://github.com/enmanuelgs/SIPADBackend) · Sistema Predictivo de Abandono Escolar (tesis)
+Analítica para predecir la deserción escolar a escala nacional en la República Dominicana, con datos del MINERD, la ONE, el CONANI y el MISPAS. Clean Architecture y Repository Pattern; C#, ASP.NET Core, PostgreSQL, Entity Framework Core y CsvHelper; 12 servicios ETL, un orquestador del proceso y 8 controladores REST.
+
+### SEGMUN · Gestión de Modelos de Naciones Unidas
+Administración y evaluación de Modelos de Naciones Unidas: delegados, comités, pases de lista y participaciones en tiempo real. .NET 9, Entity Framework Core, PostgreSQL y React. *Código privado.*
+
+### Otros
+- **[Opinions Analytics](https://github.com/enmanuelgs/OpinionsAnalytics):** proceso ETL para analizar opiniones de clientes con C# y SQL Server.
+- **[Agenda multicapas en React](https://github.com/enmanuelgs/agendaMulticapasReact):** gestión de contactos en capas que consume una API.
+- **[Mokepon](https://github.com/enmanuelgs/mokepon):** juego con JavaScript y Node.js.
 
 ---
 
-## 🎓 Educación & Certificaciones
+## Formación
 
-- **Técnico Superior en Desarrollo de Software** — ITLA (Ene 2022 – Actualidad) | *Índice 3.8*.
-- **Programador Web Full Stack** — Talento Digital, Indotel (2026).
-- **Programa de Competencias Digitales** — IMMUNE Technology Institute, Madrid (2025).
+- **Tecnólogo en Desarrollo de Software**, ITLA · Summa Cum Laude.
+- **Programador Web Full Stack**, Talento Digital, Indotel (2026).
+- **Programa de Competencias Digitales**, IMMUNE Technology Institute, Madrid (2025).
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://egsportafolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/enmanuelgs)
-[![Email](https://img.shields.io/badge/enmanuelgs002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enmanuelgs002@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/%2B1%20809%20706%201588-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/18097061588)
+[![Sitio](https://img.shields.io/badge/eguerrero.dev-002773?style=for-the-badge)](https://eguerrero.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enmanuel-guerrero-698b80247/)
+[![Correo](https://img.shields.io/badge/contacto%40eguerrero.dev-357C95?style=for-the-badge)](mailto:contacto@eguerrero.dev)
 
 </div>
