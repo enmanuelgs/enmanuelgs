@@ -1,6 +1,6 @@
 <div align="center">
 
-# Enmanuel Guerrero Santana
+# Enmanuel Guerrero
 
 ### Desarrollador Full Stack · C#, .NET, Angular, React y SQL Server · Clean Architecture
 
